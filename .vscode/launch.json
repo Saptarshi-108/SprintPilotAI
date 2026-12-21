@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-SprintpilotApplication<com.sprintpilot-sprintpilot>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.sprintpilot.sprintpilot.SprintpilotApplication",
+            "projectName": "com.sprintpilot-sprintpilot",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

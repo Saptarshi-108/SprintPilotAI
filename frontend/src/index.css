@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap");
+
+:root {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  color: #111;
+  background: #f2efe9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  transition: background-color .25s ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+  background: #f2efe9;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+main {
+  min-height: calc(100vh - 76px);
+  padding-bottom: 32px;
+}
+
+main > .MuiBox-root {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #e10600;
+}
+
+::selection {
+  color: #fff;
+  background: #e10600;
+}
+
+@keyframes sprintReveal {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes speedLine {
+  from { transform: translateX(-120%); }
+  to { transform: translateX(180%); }
+}
+
+.motion-reveal {
+  animation: sprintReveal .75s cubic-bezier(.2,.75,.25,1) both;
+}
+
+.motion-reveal-delay {
+  animation: sprintReveal .75s .14s cubic-bezier(.2,.75,.25,1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+@media (max-width: 900px) {
+  main {
+    padding-bottom: 16px;
+  }
+}
